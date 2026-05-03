@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Tree Firebase App</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>Family Tree</h1>
+        <p>Google вход с Firebase и персонални JSON данни за всеки потребител.</p>
+      </header>
+
+      <section class="auth-panel" id="authPanel">
+        <button id="loginBtn" class="btn">Вход с Google</button>
+        <button id="logoutBtn" class="btn btn-secondary" hidden>Изход</button>
+        <p id="userInfo" class="user-info"></p>
+      </section>
+
+      <section class="tree-section">
+        <div id="tree" class="tree"></div>
+      </section>
+    </main>
+
+    <script src="https://cdn.balkan.app/familytree2.js"></script>
+    <script src="/firebase-config.js"></script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
